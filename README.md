@@ -21,4 +21,4 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
- home task for SIMPL
+Simple weather application.
